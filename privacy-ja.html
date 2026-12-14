@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー</title>
+<style>
+:root { color-scheme: light dark; }
+body { margin: 0; padding: 2.5em 1.5em 4em; font: 17px/1.55 -apple-system, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif; background: #ffffff; color: #1c1c1e; }
+main { max-width: 46em; margin: 0 auto; }
+h1 { font-size: 1.9em; line-height: 1.2; margin: 0 0 0.4em; }
+h2 { font-size: 1.25em; margin: 2.2em 0 0.3em; padding-top: 1.2em; border-top: 1px solid #d1d1d6; }
+p, ul { margin: 0.6em 0; }
+ul { padding-left: 1.3em; }
+a { color: #0060df; }
+.facts { color: #636366; margin: 0.2em 0 0.8em; }
+.lead { font-size: 1.08em; }
+pre { font: 13px/1.45 ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; background: #f2f2f7; color: #1c1c1e; padding: 1.2em; border-radius: 10px; }
+footer { margin-top: 3em; color: #636366; font-size: 0.9em; }
+@media (prefers-color-scheme: dark) {
+  body { background: #101012; color: #f2f2f7; }
+  h2 { border-top-color: #3a3a3c; }
+  a { color: #6cb4ff; }
+  .facts, footer { color: #aeaeb2; }
+  pre { background: #1c1c1e; color: #e5e5ea; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>プライバシーポリシー</h1>
+<p class="facts">Apple TV用HomelabFinTV · 開発者：Calin Harangus · 最終更新日：2026年12月13日</p>
+
+<p class="lead">HomelabFinTVはデータを収集しません。開発者であるCalin Harangusは、このアプリのためのサーバを運営しておらず、このアプリから何も受け取りません。アカウントも、利用状況の統計も、クラッシュレポートも、広告も、トラッキングもありません。</p>
+
+<h2>アプリの接続先</h2>
+<p>このアプリが通信するのは、あなた自身が入力したサーバだけです：</p>
+<ul>
+<li><strong>お使いのJellyfinサーバ。</strong>ブラウズしたり再生したりするものはすべて、これらのサーバから取得されます。</li>
+<li><strong>お使いのSeerrサーバ</strong>（「設定」›「リクエスト」で設定した場合）。そこに表示されるポスターも、このサーバから取得されます。</li>
+</ul>
+<p>このアプリが自らほかのサービスに接続することはありません。これらのサーバが何をどれだけの期間保存するかは、サーバを運営する人が決めます。</p>
+<p>ただし、Jellyfinサーバの設定によっては例外が1つあります。サーバがライブTVのチャンネルをTVプロバイダ自身のストリームとして渡す場合、アプリはサーバが示すプロバイダのアドレスからそのストリームを取得します。この場合、ほかのプレーヤーと同様に、プロバイダにはあなたのネットワークアドレスが見えます。</p>
+
+<h2>アプリがサーバに送信する情報</h2>
+<ul>
+<li>サインイン時のユーザ名とパスワード、またはQuick Connectのコード。パスワードはApple TVに保存されません。サーバはアクセストークンで応答し、そのトークンが保存されます。</li>
+<li>このアプリがこのApple TV用に生成するランダムな識別子、デバイス名「Apple TV」、アプリの名前とバージョン。これにより、サーバはこのデバイスをあなたのセッションの一覧に表示できます。</li>
+<li>再生したものと、どこまで再生したか。これにより、サーバはそれを視聴済みとして表示したり、ほかのデバイスで続きから再生できるようにしたりできます。</li>
+<li>設定、お気に入り、プレイリスト、ライブラリに加えた変更と、管理者の場合はサーバに加えた変更。</li>
+<li>Seerrの場合：サインインのために一度だけJellyfinのユーザ名とパスワード、その後はあなたが行うリクエスト。</li>
+</ul>
+
+<h2>Apple TVに保存される情報</h2>
+<ul>
+<li>サーバのアドレスと名前、サインインしたユーザ、それらのユーザのアクセストークン。トークンと、あなたが入力した追加のHTTPヘッダはキーチェーンに保存されます。こうしたヘッダは、入力したサーバにのみ送信され、そのサーバの暗号化されていないhttpアドレスには、あなたが指定した場合にのみ送信されます。</li>
+<li>アプリの設定と、ビデオごとに選択したオーディオトラックと字幕トラック。</li>
+<li>最後に視聴したテレビチャンネル（最大10件）。「ライブTV」›「履歴」に表示するためのものです。そこで「履歴を消去」を選択すると、このリストは削除されます。</li>
+<li>サーバから取得した画像と字幕フォント。再取得しなくて済むように一定期間保存されます。Apple TVはこれらをいつでも削除することがあります。</li>
+<li>トップシェルフがオンの場合、視聴中のものと次に観るものの名前と画像。これにより、Apple TVのホーム画面でアプリのアイコンの上に表示できます。ホーム画面を見る人は誰でもそれらを見ることができます。これらは、サインアウトしたとき、ユーザを切り替えたとき、またはアプリの設定でトップシェルフをオフにしたときに削除されます。</li>
+</ul>
+<p>サインアウトするか、ユーザまたはサーバを削除すると、Apple TVからアクセストークンが削除され、そのアカウントで行ったSeerrのサインインもあわせて削除されます。サーバの前段にあるプロキシが設定することのあるCookieはメモリ内にのみ保持され、アプリを終了すると消去されます。アプリを削除すると、アプリの設定と保存されていたファイルも削除されます。ただし、アプリを削除した後もApple TVがアプリのキーチェーン項目を保持することがあるため、先にサインアウトしてください。</p>
+
+<h2>ホームネットワーク</h2>
+<p>このアプリは、アドレスを入力しなくても済むように、ローカルネットワーク上のJellyfinサーバを探します。その前に、Apple TVがあなたの許可を求めます。ネットワークに関する情報がネットワークの外に出ることはありません。</p>
+<p>Apple TVで「字幕ファイルを追加」を開いている間、このアプリはホームネットワーク上に専用のページを用意し、同じネットワーク内の電話やコンピュータから字幕ファイルを送信できるようにします。このページはホームネットワーク内のデバイスにのみ応答し、Apple TVに表示されたコードがある場合にのみファイルを受け付けます。ファイルはそのままJellyfinサーバに送られ、サーバがビデオに追加します。Apple TVにコピーは残りません。</p>
+
+<h2>SharePlay</h2>
+<p>FaceTime通話中にSharePlayを開始すると、Appleはビデオのタイトルと、サーバの名前および識別子を通話の参加者に渡します。これにより、参加者のApple TVで同じサーバから同じビデオを開くことができます。これはAppleのSharePlayを経由するもので、開発者を経由するものではありません。</p>
+
+<h2>Apple</h2>
+<p>App StoreとApple TVはAppleのものであり、Apple自身のプライバシーポリシーが適用されます。Apple TVの設定でアプリデベロッパとの共有を選択した場合、Appleは、あなたを特定しないクラッシュや利用状況の統計を開発者に提供することがあります。アプリ自体は何も送信しません。</p>
+<p>ProはApp Storeで購入でき、支払いはAppleが処理します。アプリがApple TVに問い合わせるのは、ProがあなたのApple Accountで購入されたか、ファミリー共有で共有されているかだけです。その結果はApple TVに保存され、どこにも送信されません。</p>
+
+<h2>お子様</h2>
+<p>このアプリは、お子様を含め、誰からも何も収集しません。</p>
+
+<h2>変更とお問い合わせ</h2>
+<p>このアプリが何らかの情報を収集し始めることがあれば、その前にこのページでお知らせします。</p>
+<p>HomelabFinTVはCalin Harangusが開発しています。このポリシーやアプリに関するご質問は、<a href="mailto:contact@harangus.de">contact@harangus.de</a>までお寄せください。</p>
+
+<footer>
+<p>HomelabFinTVはJellyfinサーバ用の非公式クライアントであり、Jellyfinプロジェクトとは提携していません。</p>
+<p><a href="licenses.html">このアプリで使用しているソフトウェアのライセンス</a></p>
+</footer>
+</main>
+</body>
+</html>

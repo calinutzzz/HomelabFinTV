@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomelabFinTV Support</title>
+<meta name="description" content="Support for HomelabFinTV, the app for Apple TV that plays what is on your Jellyfin server.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+:root { color-scheme: light dark; }
+body { margin: 0; padding: 2.5em 1.5em 4em; font: 17px/1.55 -apple-system, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif; background: #ffffff; color: #1c1c1e; }
+main { max-width: 46em; margin: 0 auto; }
+h1 { font-size: 1.9em; line-height: 1.2; margin: 0; }
+h2 { font-size: 1.25em; margin: 2.2em 0 0.3em; padding-top: 1.2em; border-top: 1px solid #d1d1d6; }
+h3 { font-size: 1.05em; margin: 1.6em 0 0.2em; }
+p, ul, ol { margin: 0.6em 0; }
+ul, ol { padding-left: 1.3em; }
+li { margin: 0.25em 0; }
+a { color: #0060df; }
+.masthead { display: flex; align-items: center; gap: 1.2em; margin-bottom: 1.4em; }
+.masthead img { width: 8em; height: auto; flex: none; }
+.facts { color: #636366; margin: 0.2em 0 0; }
+.lead { font-size: 1.08em; }
+nav { margin: 1.2em 0 0; }
+nav a { margin-right: 1.1em; white-space: nowrap; }
+.contact { font-size: 1.15em; margin: 0.4em 0 0.8em; }
+.languages a { margin-right: 0.7em; white-space: nowrap; }
+footer { margin-top: 3em; color: #636366; font-size: 0.9em; }
+@media (max-width: 32em) {
+  .masthead { flex-direction: column; align-items: flex-start; gap: 0.8em; }
+}
+@media (prefers-color-scheme: dark) {
+  body { background: #101012; color: #f2f2f7; }
+  h2 { border-top-color: #3a3a3c; }
+  a { color: #6cb4ff; }
+  .facts, footer { color: #aeaeb2; }
+}
+</style>
+</head>
+<body>
+<main>
+<header class="masthead">
+<img src="icon.svg" alt="" width="400" height="240">
+<div>
+<h1>HomelabFinTV</h1>
+<p class="facts">For Apple TV · Made by Calin Harangus</p>
+</div>
+</header>
+
+<p class="lead">HomelabFinTV plays what is on your Jellyfin server on Apple TV: films, shows, music, photos and Live TV. This page says what the app needs, how to start, and how to reach its maker.</p>
+
+<nav aria-label="On this page">
+<a href="#contact">Contact</a>
+<a href="#requirements">What you need</a>
+<a href="#start">Getting started</a>
+<a href="#pro">HomelabFinTV Pro</a>
+<a href="#questions">Questions</a>
+<a href="privacy.html">Privacy Policy</a>
+</nav>
+
+<h2 id="contact">Contact</h2>
+<p>Questions, problems and suggestions go to:</p>
+<p class="contact"><a href="mailto:contact@harangus.de">contact@harangus.de</a></p>
+<p>When something doesn't work, these details help find the cause:</p>
+<ul>
+<li>the app's version, in the app's Settings&nbsp;› About;</li>
+<li>the Apple TV's model and its tvOS version;</li>
+<li>the Jellyfin server's version, in the app's Settings, under Server;</li>
+<li>what you did and what you saw. For a video, also what Playback Info says: the Playback tab in the Apple player, or More&nbsp;› Playback Info in VLC.</li>
+</ul>
+
+<h2 id="requirements">What you need</h2>
+<ul>
+<li>An Apple TV with tvOS 26 or later.</li>
+<li>A Jellyfin server, version 10.9 or later, and a user account on it. Jellyfin is free software that runs your own media server, for example on a computer or a NAS at home. HomelabFinTV is the app you watch it with: it comes with no server, films, shows or channels of its own.</li>
+<li>For Live TV: a TV tuner or a list of channels set up on the Jellyfin server.</li>
+<li>For Requests: a Seerr server.</li>
+</ul>
+
+<h2 id="start">Getting started</h2>
+<ol>
+<li>Open HomelabFinTV. Jellyfin servers on your home network are listed under On Your Network: choose yours. Otherwise choose Add a Server and type its address, for example 192.168.1.10:8096 or media.example.com.</li>
+<li>Sign in with your Jellyfin user name and password. Or choose Quick Connect: on a phone or computer where you are already signed in, open Jellyfin, go to Settings, choose Quick Connect and enter the code the Apple TV shows.</li>
+<li>Help, in the app's sidebar, lists what the app can do and where to find it, and opens it.</li>
+</ol>
+
+<h2 id="pro">HomelabFinTV Pro</h2>
+<p>The app is free to download, and so is playing your films, shows, music and photos. One purchase in the app, HomelabFinTV Pro, unlocks the features below. You buy it once: it is no subscription. Family Sharing shares it with your family.</p>
+<ul>
+<li><strong>Live TV and Recordings</strong>: channels, the guide, recordings and series recordings.</li>
+<li><strong>Subtitle Style</strong>: size, color and font of subtitles, for every video or just one.</li>
+<li><strong>Adding Subtitle Files</strong>: send a subtitle file from a phone or computer to a video.</li>
+<li><strong>Administration</strong>: dashboard, users, libraries, server settings, plugins.</li>
+<li><strong>Continue Here</strong>: move what another of your devices plays to this Apple TV.</li>
+<li><strong>SyncPlay</strong>: watch in step with friends on other Jellyfin apps.</li>
+<li><strong>Starting SharePlay</strong>: watch together in a FaceTime call. Joining one is free.</li>
+<li><strong>Requests</strong>: ask for films and shows through Seerr.</li>
+<li><strong>Control Another Device</strong>: control your other devices, and play on them.</li>
+<li><strong>Top Shelf</strong>: Continue Watching and Next Up above the app's icon when it is in the top row.</li>
+<li><strong>App Icons</strong>: five more colors for the app's icon.</li>
+</ul>
+<p>Free for everyone: both video players; subtitles in the standard look or in the Apple TV's own caption style, with secondary subtitles, Subtitle Timing and Hide Subtitles; music and photos; several servers and users, and Apple TV profiles; HTTP headers; Picture in Picture; all ten languages; links; favorites; playing what other Jellyfin apps send to the Apple TV; and joining a SharePlay session.</p>
+<p>Buy Pro in the app under Settings&nbsp;› HomelabFinTV Pro, or by choosing any feature marked with a lock. Pro belongs to your Apple Account, not to a Jellyfin user, so it unlocks the app for every server and user you sign in with. If Pro doesn't show as unlocked on another Apple TV or after installing the app again, open the same page and choose Restore Purchases. Apple handles payments and refunds; to ask for a refund, go to <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+
+<h2 id="questions">Questions</h2>
+
+<h3>Is HomelabFinTV made by the Jellyfin project?</h3>
+<p>No. HomelabFinTV is an independent app made by Calin Harangus, and it is not affiliated with the Jellyfin project. It works with the Jellyfin servers you run or use.</p>
+
+<h3>Which player plays my videos?</h3>
+<p>The app has two: the Apple player and VLC. With Video Player on Automatic, in Settings&nbsp;› Playback, the Apple player plays the files Apple TV plays as they are and HDR video, and VLC plays everything else. You can choose either one there for all videos. If a video doesn't play well, try the other player.</p>
+
+<h3>The app can't reach my server</h3>
+<p>When it can't connect, the app says why: no answer, an address with no Jellyfin server behind it, a certificate the Apple TV doesn't trust, or a server older than 10.9. Check that the server is running and that the Apple TV can reach its address.</p>
+<p>A server can have several addresses, for example one at home and one for away. Add them in Settings&nbsp;› Servers, and the app tries them in turn. If a proxy in front of the server asks for HTTP headers, add them in Settings&nbsp;› Servers&nbsp;› your server&nbsp;› HTTP Headers.</p>
+
+<h3>A subtitle track I choose doesn't show</h3>
+<p>The player says why, under the track's name in its Subtitles menu or in a message on the screen. Playback Info says more; please include what it says if you write about it.</p>
+
+<h3>Requests show no posters</h3>
+<p>The app gets posters only through your Seerr server, never from another service. Turn on Enable Image Caching in Seerr's settings (General), and the posters appear.</p>
+
+<h3>Why does the app ask about my local network?</h3>
+<p>To find Jellyfin servers on your home network, so that you need not type an address, and for Add a Subtitle File, where a phone or computer at home sends a subtitle file to the Apple TV. Nothing about your network leaves it.</p>
+
+<h3>Which languages does the app speak?</h3>
+<p>English, German, French, Spanish, Italian, Portuguese, Japanese, Russian, Hungarian and Romanian. It follows the Apple TV's language.</p>
+
+<h3>Does the app collect data?</h3>
+<p>No. It talks only to the servers you set up yourself, and its maker receives nothing from it: no account, no usage figures, no crash reports, no advertising and no tracking. The <a href="privacy.html">privacy policy</a> has the details.</p>
+
+<h2 id="legal">Privacy and licenses</h2>
+<p><a href="privacy.html">Privacy Policy</a></p>
+<p class="languages">Also in:
+<a href="privacy-de.html" hreflang="de" lang="de">Deutsch</a>
+<a href="privacy-fr.html" hreflang="fr" lang="fr">Français</a>
+<a href="privacy-es.html" hreflang="es" lang="es">Español</a>
+<a href="privacy-it.html" hreflang="it" lang="it">Italiano</a>
+<a href="privacy-pt-PT.html" hreflang="pt-PT" lang="pt-PT">Português</a>
+<a href="privacy-ja.html" hreflang="ja" lang="ja">日本語</a>
+<a href="privacy-ru.html" hreflang="ru" lang="ru">Русский</a>
+<a href="privacy-hu.html" hreflang="hu" lang="hu">Magyar</a>
+<a href="privacy-ro.html" hreflang="ro" lang="ro">Română</a>
+</p>
+<p><a href="licenses.html">Licenses of the software the app is built with</a></p>
+
+<footer>
+<p>HomelabFinTV is an unofficial client for Jellyfin servers and is not affiliated with the Jellyfin project.</p>
+<p>Apple, Apple TV, tvOS, App Store, FaceTime and SharePlay are trademarks of Apple Inc., registered in the U.S. and other countries and regions.</p>
+<p>© 2026 Calin Harangus</p>
+</footer>
+</main>
+</body>
+</html>

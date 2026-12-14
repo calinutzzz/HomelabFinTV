@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy</title>
+<style>
+:root { color-scheme: light dark; }
+body { margin: 0; padding: 2.5em 1.5em 4em; font: 17px/1.55 -apple-system, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif; background: #ffffff; color: #1c1c1e; }
+main { max-width: 46em; margin: 0 auto; }
+h1 { font-size: 1.9em; line-height: 1.2; margin: 0 0 0.4em; }
+h2 { font-size: 1.25em; margin: 2.2em 0 0.3em; padding-top: 1.2em; border-top: 1px solid #d1d1d6; }
+p, ul { margin: 0.6em 0; }
+ul { padding-left: 1.3em; }
+a { color: #0060df; }
+.facts { color: #636366; margin: 0.2em 0 0.8em; }
+.lead { font-size: 1.08em; }
+pre { font: 13px/1.45 ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; background: #f2f2f7; color: #1c1c1e; padding: 1.2em; border-radius: 10px; }
+footer { margin-top: 3em; color: #636366; font-size: 0.9em; }
+@media (prefers-color-scheme: dark) {
+  body { background: #101012; color: #f2f2f7; }
+  h2 { border-top-color: #3a3a3c; }
+  a { color: #6cb4ff; }
+  .facts, footer { color: #aeaeb2; }
+  pre { background: #1c1c1e; color: #e5e5ea; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy</h1>
+<p class="facts">HomelabFinTV for Apple TV · Made by Calin Harangus · Last changed on 13 December 2026</p>
+
+<p class="lead">HomelabFinTV collects no data. Its maker, Calin Harangus, runs no server for it and receives nothing from it: no account, no usage figures, no crash reports, no advertising and no tracking.</p>
+
+<h2>What the app connects to</h2>
+<p>The app talks only to the servers you enter yourself:</p>
+<ul>
+<li><strong>Your Jellyfin servers.</strong> Everything you browse and play comes from them.</li>
+<li><strong>Your Seerr server</strong>, if you set one up under Settings › Requests. Posters shown there come from that server too.</li>
+</ul>
+<p>It contacts no other service by itself. What those servers keep and for how long is up to whoever runs them.</p>
+<p>One case follows from how your Jellyfin server is set up: when it passes a Live TV channel on as the TV provider's own stream, the app fetches that stream from the provider's address, which the server names. The provider then sees your network address, as it would with any player.</p>
+
+<h2>What the app sends to your servers</h2>
+<ul>
+<li>Your user name and password when you sign in, or a Quick Connect code. The password is not kept on the Apple TV; the server answers with an access token, which is.</li>
+<li>A random identifier the app makes up for this Apple TV, the device name "Apple TV", and the app's name and version, so that your server can list the device among your sessions.</li>
+<li>What you play and how far you got, so that your server can show it as watched and let you resume on other devices.</li>
+<li>Changes you make to your settings, favorites, playlists and library, and, for an administrator, to the server.</li>
+<li>For Seerr: your Jellyfin user name and password once, to sign in, and after that the requests you make.</li>
+</ul>
+
+<h2>What stays on the Apple TV</h2>
+<ul>
+<li>The addresses and names of your servers, the users who signed in, and their access tokens. Tokens and extra HTTP headers you enter are kept in the Keychain. Such headers are sent only to the server they were entered for, and to its plain-http addresses only if you say so.</li>
+<li>Your settings in the app, and the audio and subtitle tracks you picked for a video.</li>
+<li>The TV channels you watched last, at most ten, for Live TV › History. Clear History there deletes the list.</li>
+<li>Pictures and subtitle fonts fetched from your servers, kept for a while so that they need not be fetched again. Apple TV may delete them at any time.</li>
+<li>With Top Shelf on, the names and pictures of what you are watching and what is next, so that the Apple TV Home Screen can show them above the app's icon. Anyone looking at the Home Screen can see them. They are deleted when you sign out, switch users or turn Top Shelf off in the app's settings.</li>
+</ul>
+<p>Signing out, or removing a user or a server, deletes the access token from the Apple TV, and the Seerr sign-in made with that account along with it. Cookies a proxy in front of your server may set are kept in memory only and are gone when the app closes. Deleting the app deletes its settings and the files it kept; sign out first, because Apple TV may keep an app's Keychain entries after the app is gone.</p>
+
+<h2>Your home network</h2>
+<p>The app looks for Jellyfin servers on your local network, so that you need not type an address. Apple TV asks for your permission first. Nothing about your network leaves it.</p>
+<p>While Add a Subtitle File is open on the Apple TV, the app serves a page of its own on your home network, so that a phone or computer there can send it a subtitle file. The page answers only devices in your home network, and takes a file only with the code the Apple TV shows. The file goes straight on to your Jellyfin server, which adds it to the video; the Apple TV keeps no copy.</p>
+
+<h2>SharePlay</h2>
+<p>When you start SharePlay in a FaceTime call, Apple passes the title of the video and the name and identifier of your server to the people in that call, so that their Apple TVs can open the same video from the same server. This goes through Apple's SharePlay, not through the developer.</p>
+
+<h2>Apple</h2>
+<p>The App Store and Apple TV are Apple's, and Apple's own privacy policy covers them. If you chose to share analytics with app developers in Apple TV's settings, Apple may give the developer crash and usage figures that do not identify you. The app itself sends none.</p>
+<p>Pro is bought through the App Store, and Apple handles the payment. The app asks the Apple TV only whether Pro was bought with your Apple Account or shared with you through Family Sharing, keeps that answer on the Apple TV, and sends it nowhere.</p>
+
+<h2>Children</h2>
+<p>The app collects nothing from anyone, children included.</p>
+
+<h2>Changes and contact</h2>
+<p>Should the app ever start to collect something, this page will say so before it does.</p>
+<p>HomelabFinTV is made by Calin Harangus. Questions about this policy or the app go to <a href="mailto:contact@harangus.de">contact@harangus.de</a>.</p>
+
+<footer>
+<p>HomelabFinTV is an unofficial client for Jellyfin servers and is not affiliated with the Jellyfin project.</p>
+<p><a href="licenses.html">Licenses of the software it is built with</a></p>
+</footer>
+</main>
+</body>
+</html>

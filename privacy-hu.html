@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adatvédelmi szabályzat</title>
+<style>
+:root { color-scheme: light dark; }
+body { margin: 0; padding: 2.5em 1.5em 4em; font: 17px/1.55 -apple-system, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif; background: #ffffff; color: #1c1c1e; }
+main { max-width: 46em; margin: 0 auto; }
+h1 { font-size: 1.9em; line-height: 1.2; margin: 0 0 0.4em; }
+h2 { font-size: 1.25em; margin: 2.2em 0 0.3em; padding-top: 1.2em; border-top: 1px solid #d1d1d6; }
+p, ul { margin: 0.6em 0; }
+ul { padding-left: 1.3em; }
+a { color: #0060df; }
+.facts { color: #636366; margin: 0.2em 0 0.8em; }
+.lead { font-size: 1.08em; }
+pre { font: 13px/1.45 ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; background: #f2f2f7; color: #1c1c1e; padding: 1.2em; border-radius: 10px; }
+footer { margin-top: 3em; color: #636366; font-size: 0.9em; }
+@media (prefers-color-scheme: dark) {
+  body { background: #101012; color: #f2f2f7; }
+  h2 { border-top-color: #3a3a3c; }
+  a { color: #6cb4ff; }
+  .facts, footer { color: #aeaeb2; }
+  pre { background: #1c1c1e; color: #e5e5ea; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Adatvédelmi szabályzat</h1>
+<p class="facts">HomelabFinTV Apple TV-hez · Készítette: Calin Harangus · Utolsó módosítás: 2026. december 13.</p>
+
+<p class="lead">A HomelabFinTV nem gyűjt adatokat. Készítője, Calin Harangus, nem üzemeltet hozzá szervert, és semmit sem kap tőle: nincs fiók, nincsenek használati adatok, nincsenek összeomlási jelentések, nincs hirdetés és nincs követés.</p>
+
+<h2>Mihez csatlakozik az app?</h2>
+<p>Az app csak azokkal a szerverekkel kommunikál, amelyeket Ön maga ad meg:</p>
+<ul>
+<li><strong>Az Ön Jellyfin-szerverei.</strong> Minden, amit böngész és lejátszik, ezekről érkezik.</li>
+<li><strong>Az Ön Seerr-szervere</strong>, ha beállít egyet a Beállítások › Kérések menüben. Az ott megjelenő poszterek is erről a szerverről érkeznek.</li>
+</ul>
+<p>Más szolgáltatással magától nem lép kapcsolatba. Hogy ezek a szerverek mit és mennyi ideig tárolnak, az üzemeltetőjükön múlik.</p>
+<p>Egy eset abból adódik, ahogyan az Ön Jellyfin-szervere be van állítva: ha a szerver egy élő tv-csatornát magának a tv-szolgáltatónak az adásfolyamaként ad tovább, az app ezt az adásfolyamot a szolgáltató címéről kéri le, amelyet a szerver ad meg. A szolgáltató ilyenkor látja az Ön hálózati címét, ahogyan bármely más lejátszó esetében is.</p>
+
+<h2>Mit küld az app az Ön szervereinek?</h2>
+<ul>
+<li>Bejelentkezéskor a felhasználónevét és a jelszavát, vagy egy Quick Connect-kódot. A jelszót az Apple TV nem tárolja; a szerver egy hozzáférési tokennel válaszol, amelyet viszont tárol.</li>
+<li>Egy véletlenszerű azonosítót, amelyet az app ehhez az Apple TV-hez hoz létre, az „Apple TV” eszköznevet, valamint az app nevét és verzióját, hogy a szerver az Ön munkamenetei között listázhassa az eszközt.</li>
+<li>Hogy mit játszik le, és meddig jutott, hogy a szerver megnézettként jelölhesse meg, és Ön más eszközökön folytathassa.</li>
+<li>A beállításain, kedvencein, lejátszási listáin és könyvtárán végzett módosításait, adminisztrátor esetén pedig a szerveren végzetteket is.</li>
+<li>A Seerr esetében: egyszer a Jellyfin-felhasználónevét és -jelszavát a bejelentkezéshez, utána pedig a kéréseit.</li>
+</ul>
+
+<h2>Mi marad az Apple TV-n?</h2>
+<ul>
+<li>A szerverei címei és nevei, a bejelentkezett felhasználók és a hozzáférési tokenjeik. A tokeneket és az Ön által megadott további HTTP-fejléceket a Kulcskarika tárolja. Az ilyen fejléceket az app csak annak a szervernek küldi el, amelyhez megadták őket, a titkosítatlan http-címeire pedig csak akkor, ha Ön ezt kéri.</li>
+<li>Az app beállításai, valamint a videókhoz kiválasztott hang- és feliratsávok.</li>
+<li>A legutóbb nézett tv-csatornák, legfeljebb tíz, az Élő tv › Előzmények nézethez. Az ottani Előzmények törlése gomb törli a listát.</li>
+<li>A szervereiről letöltött képek és felirat-betűtípusok, amelyeket az app egy ideig megőriz, hogy ne kelljen újra letölteni őket. Az Apple TV bármikor törölheti őket.</li>
+<li>Ha a Felső polc be van kapcsolva, annak a címe és képei, amit éppen néz, és ami következik, hogy az Apple TV Főképernyője megjeleníthesse őket az app ikonja felett. Bárki láthatja őket, aki a Főképernyőt nézi. Törlődnek, amikor kijelentkezik, felhasználót vált, vagy kikapcsolja a Felső polcot az app beállításaiban.</li>
+</ul>
+<p>A kijelentkezés, illetve egy felhasználó vagy szerver eltávolítása törli a hozzáférési tokent az Apple TV-ről, és vele együtt az ezzel a fiókkal létrehozott Seerr-bejelentkezést is. A szervere előtt álló proxy által esetleg beállított cookie-k csak a memóriában maradnak, és az app bezárásakor eltűnnek. Az app törlése törli a beállításait és az általa tárolt fájlokat; előtte jelentkezzen ki, mert az Apple TV az app törlése után is megtarthatja az app Kulcskarika-bejegyzéseit.</p>
+
+<h2>Az Ön otthoni hálózata</h2>
+<p>Az app Jellyfin-szervereket keres a helyi hálózaton, hogy ne kelljen címet beírnia. Az Apple TV előbb engedélyt kér Öntől. A hálózatára vonatkozó semmilyen adat nem hagyja el azt.</p>
+<p>Amíg a „Feliratfájl hozzáadása” nyitva van az Apple TV-n, az app saját oldalt tesz elérhetővé az otthoni hálózatán, hogy egy ottani telefon vagy számítógép feliratfájlt küldhessen neki. Az oldal csak az otthoni hálózat eszközeinek válaszol, és fájlt csak az Apple TV-n látható kóddal fogad el. A fájl egyenesen a Jellyfin-szerverére kerül, amely hozzáadja a videóhoz; az Apple TV nem tart meg róla másolatot.</p>
+
+<h2>SharePlay</h2>
+<p>Amikor egy FaceTime-hívásban elindítja a SharePlayt, az Apple továbbítja a videó címét, valamint a szervere nevét és azonosítóját a hívás résztvevőinek, hogy az Apple TV-jük ugyanazt a videót nyithassa meg ugyanarról a szerverről. Ez az Apple SharePlay szolgáltatásán keresztül történik, nem a fejlesztőn keresztül.</p>
+
+<h2>Apple</h2>
+<p>Az App Store és az Apple TV az Apple-é, és rájuk az Apple saját adatvédelmi szabályzata vonatkozik. Ha az Apple TV beállításaiban az elemzési adatok appfejlesztőkkel való megosztását választotta, az Apple átadhat a fejlesztőnek olyan összeomlási és használati adatokat, amelyek nem azonosítják Önt. Maga az app semmit sem küld.</p>
+<p>A Pro az App Store-on keresztül vásárolható meg, a fizetést az Apple intézi. Az app csak azt kérdezi meg az Apple TV-től, hogy a Pro-t megvásárolták-e az Ön Apple-fiókjával, vagy megosztották-e Önnel a Családi megosztással; ezt a választ az Apple TV-n tartja, és sehová sem küldi el.</p>
+
+<h2>Gyermekek</h2>
+<p>Az app senkiről sem gyűjt semmit, a gyermekeket is beleértve.</p>
+
+<h2>Változások és kapcsolat</h2>
+<p>Ha az app valaha is elkezdene bármit gyűjteni, ez az oldal még azelőtt közölni fogja.</p>
+<p>A HomelabFinTV-t Calin Harangus készíti. Az ezzel a szabályzattal vagy az appal kapcsolatos kérdéseit a <a href="mailto:contact@harangus.de">contact@harangus.de</a> címre küldheti.</p>
+
+<footer>
+<p>A HomelabFinTV egy nem hivatalos kliens Jellyfin-szerverekhez, és nem áll kapcsolatban a Jellyfin projekttel.</p>
+<p><a href="licenses.html">Az app felépítéséhez használt szoftverek licencei</a></p>
+</footer>
+</main>
+</body>
+</html>

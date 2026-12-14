@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzrichtlinie</title>
+<style>
+:root { color-scheme: light dark; }
+body { margin: 0; padding: 2.5em 1.5em 4em; font: 17px/1.55 -apple-system, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif; background: #ffffff; color: #1c1c1e; }
+main { max-width: 46em; margin: 0 auto; }
+h1 { font-size: 1.9em; line-height: 1.2; margin: 0 0 0.4em; }
+h2 { font-size: 1.25em; margin: 2.2em 0 0.3em; padding-top: 1.2em; border-top: 1px solid #d1d1d6; }
+p, ul { margin: 0.6em 0; }
+ul { padding-left: 1.3em; }
+a { color: #0060df; }
+.facts { color: #636366; margin: 0.2em 0 0.8em; }
+.lead { font-size: 1.08em; }
+pre { font: 13px/1.45 ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; background: #f2f2f7; color: #1c1c1e; padding: 1.2em; border-radius: 10px; }
+footer { margin-top: 3em; color: #636366; font-size: 0.9em; }
+@media (prefers-color-scheme: dark) {
+  body { background: #101012; color: #f2f2f7; }
+  h2 { border-top-color: #3a3a3c; }
+  a { color: #6cb4ff; }
+  .facts, footer { color: #aeaeb2; }
+  pre { background: #1c1c1e; color: #e5e5ea; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Datenschutzrichtlinie</h1>
+<p class="facts">HomelabFinTV für Apple TV · Entwickelt von Calin Harangus · Zuletzt geändert am 13. Dezember 2026</p>
+
+<p class="lead">HomelabFinTV erhebt keine Daten. Ihr Entwickler, Calin Harangus, betreibt keinen Server dafür und erhält nichts von der App: keinen Account, keine Nutzungszahlen, keine Absturzberichte, keine Werbung und kein Tracking.</p>
+
+<h2>Womit sich die App verbindet</h2>
+<p>Die App kommuniziert nur mit den Servern, die du selbst eingibst:</p>
+<ul>
+<li><strong>Deine Jellyfin-Server.</strong> Alles, was du durchsuchst und abspielst, kommt von ihnen.</li>
+<li><strong>Dein Seerr-Server</strong>, wenn du einen unter Einstellungen › Anfragen einrichtest. Die dort angezeigten Poster kommen ebenfalls von diesem Server.</li>
+</ul>
+<p>Von sich aus kontaktiert sie keinen anderen Dienst. Was diese Server speichern und wie lange, entscheidet, wer sie betreibt.</p>
+<p>Ein Fall ergibt sich daraus, wie dein Jellyfin-Server eingerichtet ist: Gibt er einen Live-TV-Sender als den Stream des TV-Anbieters selbst weiter, ruft die App diesen Stream von der Adresse des Anbieters ab, die der Server nennt. Der Anbieter sieht dann deine Netzwerkadresse, wie bei jedem anderen Player.</p>
+
+<h2>Was die App an deine Server sendet</h2>
+<ul>
+<li>Deinen Benutzernamen und dein Passwort, wenn du dich anmeldest, oder einen Quick Connect-Code. Das Passwort wird nicht auf dem Apple TV gespeichert; der Server antwortet mit einem Zugriffstoken, das gespeichert wird.</li>
+<li>Eine zufällige Kennung, die die App für dieses Apple TV erzeugt, den Gerätenamen „Apple TV“ sowie Name und Version der App, damit dein Server das Gerät unter deinen Sitzungen anzeigen kann.</li>
+<li>Was du abspielst und wie weit du gekommen bist, damit dein Server es als gesehen anzeigen und dich auf anderen Geräten fortsetzen lassen kann.</li>
+<li>Änderungen, die du an deinen Einstellungen, Favoriten, Playlists und deiner Mediathek vornimmst, und, als Administrator, am Server.</li>
+<li>Für Seerr: einmalig deinen Jellyfin-Benutzernamen und dein Passwort, um dich anzumelden, und danach die Anfragen, die du stellst.</li>
+</ul>
+
+<h2>Was auf dem Apple TV bleibt</h2>
+<ul>
+<li>Die Adressen und Namen deiner Server, die Benutzer, die sich angemeldet haben, und deren Zugriffstokens. Tokens und zusätzliche HTTP-Header, die du eingibst, werden im Schlüsselbund gespeichert. Solche Header werden nur an den Server gesendet, für den sie eingegeben wurden, und an seine Adressen mit einfachem http nur, wenn du das festlegst.</li>
+<li>Deine Einstellungen in der App sowie die Audio- und Untertitelspuren, die du für ein Video gewählt hast.</li>
+<li>Die zuletzt angesehenen TV-Sender, höchstens zehn, für Live-TV › Verlauf. Verlauf löschen leert die Liste dort.</li>
+<li>Von deinen Servern geladene Bilder und Untertitelschriften, die eine Zeit lang aufbewahrt werden, damit sie nicht erneut geladen werden müssen. Das Apple TV kann sie jederzeit löschen.</li>
+<li>Bei eingeschaltetem Top Shelf die Namen und Bilder dessen, was du gerade ansiehst und was als Nächstes kommt, damit der Home-Bildschirm des Apple TV sie über dem Symbol der App zeigen kann. Jeder, der auf den Home-Bildschirm schaut, kann sie sehen. Sie werden gelöscht, wenn du dich abmeldest, den Benutzer wechselst oder Top Shelf in den Einstellungen der App ausschaltest.</li>
+</ul>
+<p>Beim Abmelden oder Entfernen eines Benutzers oder Servers wird das Zugriffstoken vom Apple TV gelöscht, und mit ihm die mit diesem Account erfolgte Anmeldung bei Seerr. Cookies, die ein Proxy vor deinem Server setzt, werden nur im Arbeitsspeicher gehalten und sind weg, wenn die App geschlossen wird. Beim Löschen der App werden ihre Einstellungen und die von ihr gespeicherten Dateien gelöscht; melde dich vorher ab, denn das Apple TV kann die Schlüsselbundeinträge einer App behalten, nachdem sie gelöscht wurde.</p>
+
+<h2>Dein Heimnetzwerk</h2>
+<p>Die App sucht in deinem lokalen Netzwerk nach Jellyfin-Servern, damit du keine Adresse eingeben musst. Das Apple TV fragt dich vorher um Erlaubnis. Nichts über dein Netzwerk verlässt es.</p>
+<p>Solange „Untertiteldatei hinzufügen“ auf dem Apple TV geöffnet ist, stellt die App in deinem Heimnetzwerk eine eigene Seite bereit, über die ein Telefon oder Computer dort ihr eine Untertiteldatei senden kann. Die Seite antwortet nur Geräten in deinem Heimnetzwerk und nimmt eine Datei nur mit dem Code an, den das Apple TV zeigt. Die Datei geht direkt weiter an deinen Jellyfin-Server, der sie dem Video hinzufügt; das Apple TV behält keine Kopie.</p>
+
+<h2>SharePlay</h2>
+<p>Wenn du SharePlay in einem FaceTime-Anruf startest, übermittelt Apple den Titel des Videos sowie den Namen und die Kennung deines Servers an die Personen in diesem Anruf, damit ihre Apple TV-Geräte dasselbe Video vom selben Server öffnen können. Das läuft über SharePlay von Apple, nicht über den Entwickler.</p>
+
+<h2>Apple</h2>
+<p>Der App Store und das Apple TV gehören Apple, und dafür gilt die Datenschutzrichtlinie von Apple. Wenn du in den Einstellungen des Apple TV festgelegt hast, Analysedaten mit App-Entwicklern zu teilen, kann Apple dem Entwickler Absturz- und Nutzungszahlen geben, die dich nicht identifizieren. Die App selbst sendet keine.</p>
+<p>Pro wird über den App Store gekauft, und Apple wickelt die Zahlung ab. Die App fragt das Apple TV nur, ob Pro mit deinem Apple Account gekauft oder über die Familienfreigabe mit dir geteilt wurde, behält diese Antwort auf dem Apple TV und sendet sie nirgendwohin.</p>
+
+<h2>Kinder</h2>
+<p>Die App erhebt von niemandem etwas, auch nicht von Kindern.</p>
+
+<h2>Änderungen und Kontakt</h2>
+<p>Sollte die App jemals beginnen, etwas zu erheben, wird diese Seite das vorher mitteilen.</p>
+<p>HomelabFinTV wird von Calin Harangus entwickelt. Fragen zu dieser Richtlinie oder zur App richtest du an <a href="mailto:contact@harangus.de">contact@harangus.de</a>.</p>
+
+<footer>
+<p>HomelabFinTV ist ein inoffizieller Client für Jellyfin-Server und steht in keiner Verbindung zum Jellyfin-Projekt.</p>
+<p><a href="licenses.html">Lizenzen der Software, mit der die App erstellt wurde</a></p>
+</footer>
+</main>
+</body>
+</html>

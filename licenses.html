@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Licenses</title>
+<style>
+:root { color-scheme: light dark; }
+body { margin: 0; padding: 2.5em 1.5em 4em; font: 17px/1.55 -apple-system, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif; background: #ffffff; color: #1c1c1e; }
+main { max-width: 46em; margin: 0 auto; }
+h1 { font-size: 1.9em; line-height: 1.2; margin: 0 0 0.4em; }
+h2 { font-size: 1.25em; margin: 2.2em 0 0.3em; padding-top: 1.2em; border-top: 1px solid #d1d1d6; }
+p, ul { margin: 0.6em 0; }
+ul { padding-left: 1.3em; }
+a { color: #0060df; }
+.facts { color: #636366; margin: 0.2em 0 0.8em; }
+.lead { font-size: 1.08em; }
+pre { font: 13px/1.45 ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; background: #f2f2f7; color: #1c1c1e; padding: 1.2em; border-radius: 10px; }
+footer { margin-top: 3em; color: #636366; font-size: 0.9em; }
+@media (prefers-color-scheme: dark) {
+  body { background: #101012; color: #f2f2f7; }
+  h2 { border-top-color: #3a3a3c; }
+  a { color: #6cb4ff; }
+  .facts, footer { color: #aeaeb2; }
+  pre { background: #1c1c1e; color: #e5e5ea; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Licenses</h1>
+<p class="facts">HomelabFinTV for Apple TV · Made by Calin Harangus · <a href="mailto:contact@harangus.de">contact@harangus.de</a></p>
+<p class="lead">This app is built with the open-source software listed here. Each part remains under its own license, which this page names and links to in full. The app itself is not open source: it is © Calin Harangus.</p>
+<h2>VLCKit 3.7.3</h2>
+<p class="facts">GNU Lesser General Public License, version 2.1 or later · Copyright © VideoLAN and the VLC authors</p>
+<p>Plays the videos Apple's own player cannot. This app uses VideoLAN's own build of TVVLCKit (VLCKit commit 319ed2c0, VLC commit 79128878), unchanged, as a separate library inside the app (TVVLCKit.framework).</p>
+<p>VLCKit contains libVLC and the libraries VLC is built with, each under an open-source license of its own, among them FFmpeg, LIVE555 Streaming Media, libass, FreeType, FriBidi, HarfBuzz, libdvbpsi, libebml, libmatroska, dav1d, libvpx, Opus, Vorbis, Theora, Speex, FLAC, mpg123, TagLib, libxml2, GnuTLS, libgcrypt, libgpg-error, libnfs, libsmb2, libdsm, libssh2, libupnp, libplacebo, SoX Resampler, ZVBI, OpenJPEG, libpng, zlib, Protocol Buffers and Lua. FFmpeg is used under the LGPL, version 2.1 or later.</p>
+<p><strong>Source code.</strong> VideoLAN publishes the source of VLCKit and of the libraries in it at <a href="https://code.videolan.org/videolan/VLCKit">code.videolan.org/videolan/VLCKit</a>, and the build this app uses at <a href="https://download.videolan.org/pub/cocoapods/prod/TVVLCKit-3.7.3-319ed2c0-79128878.tar.xz">download.videolan.org</a>. Should you not be able to get the source there, write to Calin Harangus at <a href="mailto:contact@harangus.de">contact@harangus.de</a>, and it will be sent to you. This offer holds for three years from the day you got the app.</p>
+<p><strong>Your rights.</strong> As the license asks, you may change this app's copy of VLCKit for your own use, and take the app apart as far as that is needed to debug such changes.</p>
+<p><a href="license-vlckit.html">The license in full</a></p>
+<h2>Jellyfin SDK for Swift 3.4.0</h2>
+<p class="facts">Mozilla Public License 2.0 · Copyright © the Jellyfin contributors</p>
+<p>Talks to Jellyfin servers. Used as published, without changes. Source code: <a href="https://github.com/jellyfin/jellyfin-sdk-swift">github.com/jellyfin/jellyfin-sdk-swift</a>.</p>
+<p><a href="license-jellyfin-sdk-swift.html">The license in full</a></p>
+<h2>Get 2.2.1</h2>
+<p class="facts">MIT License · Copyright © 2021–2024 Alexander Grebenyuk</p>
+<p>Sends the requests of the Jellyfin SDK. Source code: <a href="https://github.com/kean/Get">github.com/kean/Get</a>.</p>
+<p><a href="license-get.html">The license in full</a></p>
+<h2>SwiftNIO 2.105.2</h2>
+<p class="facts">Apache License 2.0 · Copyright © Apple Inc. and the SwiftNIO project authors</p>
+<p>Networking, used by the Jellyfin SDK to find servers on the local network. Source code: <a href="https://github.com/apple/swift-nio">github.com/apple/swift-nio</a>.</p>
+<p><a href="license-swift-nio.html">The license in full and its notice</a></p>
+<h2>SwiftNIO Transport Services 1.28.0</h2>
+<p class="facts">Apache License 2.0 · Copyright © Apple Inc. and the SwiftNIO project authors</p>
+<p>Networking, used by the Jellyfin SDK to find servers on the local network. Source code: <a href="https://github.com/apple/swift-nio-transport-services">github.com/apple/swift-nio-transport-services</a>.</p>
+<p><a href="license-swift-nio-transport-services.html">The license in full</a></p>
+<h2>Swift Atomics 1.3.1</h2>
+<p class="facts">Apache License 2.0 with Runtime Library Exception · Copyright © Apple Inc. and the Swift project authors</p>
+<p>Used by SwiftNIO. Source code: <a href="https://github.com/apple/swift-atomics">github.com/apple/swift-atomics</a>.</p>
+<p><a href="license-swift-atomics.html">The license in full</a></p>
+<h2>Swift Collections 1.7.6</h2>
+<p class="facts">Apache License 2.0 with Runtime Library Exception · Copyright © Apple Inc. and the Swift project authors</p>
+<p>Used by SwiftNIO. Source code: <a href="https://github.com/apple/swift-collections">github.com/apple/swift-collections</a>.</p>
+<p><a href="license-swift-collections.html">The license in full</a></p>
+<h2>Swift System 1.9.0</h2>
+<p class="facts">Apache License 2.0 with Runtime Library Exception · Copyright © Apple Inc. and the Swift project authors</p>
+<p>Used by SwiftNIO. Source code: <a href="https://github.com/apple/swift-system">github.com/apple/swift-system</a>.</p>
+<p><a href="license-swift-system.html">The license in full</a></p>
+<footer>
+<p>This app is an unofficial client for Jellyfin servers and is not affiliated with the Jellyfin project. Jellyfin belongs to the Jellyfin project, and VLC and VLCKit to VideoLAN.</p>
+<p>Made by Calin Harangus. Contact: <a href="mailto:contact@harangus.de">contact@harangus.de</a></p>
+<p><a href="privacy.html">Privacy policy</a></p>
+</footer>
+</main>
+</body>
+</html>
